@@ -1,0 +1,10 @@
+body {
+  font-family: Georgia, serif;
+  max-width: 38rem;
+  margin: 3rem auto;
+  line-height: 1.5;
+}
+
+h1 {
+  color: #0e7c7b;
+}
